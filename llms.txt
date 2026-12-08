@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 6830 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 6829 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -122,7 +122,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [TruPlugEV](https://launchfree.io/listings/truplugev.html): Compare EV charging cost and time at home and on the road (Travel).
 
 ## Categories
-- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1179 free AI / ML launches.
+- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1178 free AI / ML launches.
 - [Productivity](https://launchfree.io/categories/productivity.html): 1060 free Productivity launches.
 - [Creator Tools](https://launchfree.io/categories/creator-tools.html): 647 free Creator Tools launches.
 - [SaaS](https://launchfree.io/categories/saas.html): 584 free SaaS launches.
