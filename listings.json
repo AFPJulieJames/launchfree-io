@@ -109262,5 +109262,21 @@
   "slug": "glowback",
   "date": "2026-12-08",
   "mrr": ""
+ },
+ {
+  "id": "zoopfizz",
+  "name": "ZoopFizz",
+  "tagline": "AI video templates for TikTok and Reels from your photos",
+  "desc": "ZoopFizz is an AI video workspace for social creators. Pick a template, add your photos or text, and generate a short vertical clip for TikTok or…",
+  "emoji": "Z",
+  "logo": "",
+  "cat": "Creator Tools",
+  "url": "https://zoopfizz.com/",
+  "stage": "Live",
+  "votes": 0,
+  "featured": false,
+  "slug": "zoopfizz",
+  "date": "2026-12-08",
+  "mrr": ""
  }
 ]
