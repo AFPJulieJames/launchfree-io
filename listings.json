@@ -109422,5 +109422,21 @@
   "slug": "shout-my-post",
   "date": "2026-12-08",
   "mrr": ""
+ },
+ {
+  "id": "veltrixrank-pro",
+  "name": "VeltrixRank Pro",
+  "tagline": "SEO, AEO and AI growth extension for Chrome and Edge",
+  "desc": "VeltrixRank Pro, also submitted as OmniSEO Pro, is a browser extension for Chrome and Edge with SERP overlay cards, a 14-tab on-page SEO and AEO…",
+  "emoji": "V",
+  "logo": "",
+  "cat": "Marketing",
+  "url": "https://veltrixcode.com/store/veltrix-omniseo-pro-extension",
+  "stage": "Live",
+  "votes": 0,
+  "featured": false,
+  "slug": "veltrixrank-pro",
+  "date": "2026-12-08",
+  "mrr": ""
  }
 ]
