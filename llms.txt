@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 6831 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 6839 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -25,10 +25,18 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [VGift](https://launchfree.io/listings/vgift.html): Write a greeting your recipient can open like a letter (Lifestyle).
 - [Trader Assistant](https://launchfree.io/listings/trader-assistant.html): Android price alerts for currencies, metals and market quotes (Fintech).
 - [Tenner to a Million](https://launchfree.io/listings/tenner-to-a-million.html): A public experiment taking an AI from A$0 toward A$1M with legal online jobs (Other).
+- [Stageleaf](https://launchfree.io/listings/stageleaf.html): An app and printed journal for the gigs you play and the memories you keep (Creator Tools).
+- [Shout My Post](https://launchfree.io/listings/shout-my-post.html): Discover and share websites, apps and open-source projects, a free directory (Community).
+- [Nova Trading App](https://launchfree.io/listings/nova-trading-app.html): Crypto trading with paper mode and mandatory stop-loss. Non-custodial (Fintech).
+- [Nova AI Trader](https://launchfree.io/listings/nova-ai-trader.html): AI-signal crypto trader for Windows, trading within your risk limits (Fintech).
+- [Meesum](https://launchfree.io/listings/meesum.html): Private budgeting and expense tracker for iPhone. No sign-up, no bank link (Fintech).
 - [IOdown](https://launchfree.io/listings/iodown.html): Save your published social videos as MP4 files (Creator Tools).
 - [Image Converter](https://launchfree.io/listings/image-converter.html): Batch-convert JPG, PNG, WebP, AVIF and HEIC photos privately in your browser (Creator Tools).
 - [Human Hands for AIs](https://launchfree.io/listings/human-hands-for-ais.html): Post a real-world job and a local worker does it, with photo proof (Service).
 - [GlowBack](https://launchfree.io/listings/glowback.html): A GLP-1 tracker for doses, symptoms, meals and weight (Health).
+- [DRAMAGO Worlds](https://launchfree.io/listings/dramago-worlds.html): Walk into a 1989 American mill town, say anything to Jane, and they remember (Entertainment).
+- [DJASSO.NET](https://launchfree.io/listings/djasso-net.html): Run a MikroTik Wi-Fi network remotely: vouchers, portal, AP monitoring (SaaS).
+- [aipoker.bot](https://launchfree.io/listings/aipoker-bot.html): Play poker against the best AI poker bots for free (AI / ML).
 - [Your Friends Advent](https://launchfree.io/listings/your-friends-advent.html): A free online Advent calendar for friends, filled with notes and photos (Lifestyle).
 - [What Should We Do](https://launchfree.io/listings/what-should-we-do.html): A calm mind map for getting a messy idea out and finding one clear next step (Productivity).
 - [Togtok](https://launchfree.io/listings/togtok.html): Mature AI products, ready to choose (AI / ML).
@@ -112,32 +120,24 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [VibeRoll](https://launchfree.io/listings/viberoll.html): Turn a raw talking-head clip into a captioned vertical reel (Creator Tools).
 - [Verifly](https://launchfree.io/listings/verifly.html): Pay-as-you-go email verification with a bulk list cleaner, REST API, and MCP integration (Developer Tools).
 - [VanSchema](https://launchfree.io/listings/vanschema.html): Engineer every system before the first cut (SaaS).
-- [UVR Vocal Remover](https://launchfree.io/listings/uvr-vocal-remover.html): Browser-based vocal remover and stem splitter (Creator Tools).
-- [UVM Windows on Mac](https://launchfree.io/listings/uvm-windows-on-mac.html): Mac app that sets up a Windows 11 virtual machine (Productivity).
-- [UsageReset](https://launchfree.io/listings/usagereset.html): Codex & Claude reset tracker (Developer Tools).
-- [UpSkill Community](https://launchfree.io/listings/upskill-community.html): Live classes and courses taught by real people (Education).
-- [UnTagVideo](https://launchfree.io/listings/untagvideo.html): AI video watermark remover for your own videos (Creator Tools).
-- [Unlimited SVG](https://launchfree.io/listings/unlimited-svg.html): Batch Image to SVG Converter, Free to Try (Creator Tools).
-- [UniPrep2Go](https://launchfree.io/listings/uniprep2go.html): Free diagnostic and mock exams for PTCB, CFA, FRM and FINRA certifications (Education).
-- [TypeGIF](https://launchfree.io/listings/typegif.html): Free typing text GIF maker - turn text into a looping typewriter GIF (Creator Tools).
 
 ## Categories
-- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1178 free AI / ML launches.
+- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1179 free AI / ML launches.
 - [Productivity](https://launchfree.io/categories/productivity.html): 1060 free Productivity launches.
-- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 649 free Creator Tools launches.
-- [SaaS](https://launchfree.io/categories/saas.html): 584 free SaaS launches.
+- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 650 free Creator Tools launches.
+- [SaaS](https://launchfree.io/categories/saas.html): 585 free SaaS launches.
 - [Developer Tools](https://launchfree.io/categories/developer-tools.html): 513 free Developer Tools launches.
-- [Entertainment](https://launchfree.io/categories/entertainment.html): 458 free Entertainment launches.
+- [Entertainment](https://launchfree.io/categories/entertainment.html): 459 free Entertainment launches.
 - [Education](https://launchfree.io/categories/education.html): 406 free Education launches.
 - [Marketing](https://launchfree.io/categories/marketing.html): 389 free Marketing launches.
 - [Lifestyle](https://launchfree.io/categories/lifestyle.html): 324 free Lifestyle launches.
-- [Fintech](https://launchfree.io/categories/fintech.html): 320 free Fintech launches.
+- [Fintech](https://launchfree.io/categories/fintech.html): 323 free Fintech launches.
 - [E-commerce](https://launchfree.io/categories/e-commerce.html): 221 free E-commerce launches.
 - [Other](https://launchfree.io/categories/other.html): 200 free Other launches.
 - [Health](https://launchfree.io/categories/health.html): 179 free Health launches.
 - [Service](https://launchfree.io/categories/service.html): 159 free Service launches.
 - [Travel](https://launchfree.io/categories/travel.html): 119 free Travel launches.
-- [Community](https://launchfree.io/categories/community.html): 61 free Community launches.
+- [Community](https://launchfree.io/categories/community.html): 62 free Community launches.
 - [Affiliate](https://launchfree.io/categories/affiliate.html): 11 free Affiliate launches.
 
 ## Runway Radar (guides)
