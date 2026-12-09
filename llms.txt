@@ -77,7 +77,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [ZebraSheet](https://launchfree.io/listings/zebrasheet.html): Print Excel and CSV rows to a Zebra label printer (Productivity).
 - [Zapmatte](https://launchfree.io/listings/zapmatte.html): Browser green screen remover with ProRes 4444, WebM and alpha matte outputs (Creator Tools).
 - [Youmiro](https://launchfree.io/listings/youmiro.html): AI image maker with AI video generation on the way (AI / ML).
-- [You First](https://launchfree.io/listings/you-first.html): Parent education on changing how you respond to childhood anxiety. Educational programs, not therapy (Education).
+- [You First](https://launchfree.io/listings/you-first.html): Parent education on changing how you respond to your child's anxiety (Education).
 - [York Vault](https://launchfree.io/listings/york-vault.html): Photo vault for iPhone and Android. Encrypted on your device (Productivity).
 - [Yes B'y](https://launchfree.io/listings/yes-b-y.html): Free Newfoundland slang dictionary with audio (Education).
 - [XRPL.to](https://launchfree.io/listings/xrpl-to.html): XRP Ledger token screener, DEX and free API (Fintech).
