@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8113 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8159 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -49,6 +49,8 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Vrolen](https://launchfree.io/listings/vrolen.html): Continuous improvement software for manufacturing and supply chain teams (SaaS).
 - [Vostlinx](https://launchfree.io/listings/vostlinx.html): Organize personal files on a private Mac canvas (Productivity).
 - [VolunteerBadge](https://launchfree.io/listings/volunteerbadge.html): Free volunteer screening platform for nonprofits, churches & camps (SaaS).
+- [VoltReflex Reflex Game](https://launchfree.io/listings/voltreflex-reflex-game.html): How fast can you hit 15 targets without missing a single one? (Entertainment).
+- [VolleyballTV](https://launchfree.io/listings/volleyballtv.html): A volleyball match page that stays useful after the last point (Entertainment).
 - [VoiceTestLab](https://launchfree.io/listings/voicetestlab.html): Free vocal range test in your browser, no sign-up (Education).
 - [Vocazap: English Vocabulary for IELTS](https://launchfree.io/listings/vocazap-english-vocabulary-for-ielts.html): Smart spaced-repetition English vocabulary for IELTS (Education).
 - [Vocal Range Test](https://launchfree.io/listings/vocal-range-test.html): Free vocal range test in your browser: see your lowest and highest notes (Education).
@@ -74,8 +76,10 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [True Wavelength](https://launchfree.io/listings/true-wavelength.html): Explore your chart and see how you connect with others (Lifestyle).
 - [TriviaBeam](https://launchfree.io/listings/triviabeam.html): Jeopardy Game Maker, Create Custom Boards & Host Live Online (Entertainment).
 - [Trimwell for Google Docs](https://launchfree.io/listings/trimwell-for-google-docs.html): Set any page size in Google Docs, with sane margins and one-click Undo (Productivity).
+- [Trendloomy](https://launchfree.io/listings/trendloomy.html): Estimated search volume, CPC and competition, inside Google Trends (Marketing).
 - [Trama](https://launchfree.io/listings/trama.html): Watch client storefronts without migrating them (Developer Tools).
 - [Trafficledger for Google Sheets](https://launchfree.io/listings/trafficledger-for-google-sheets.html): Saved GA4 reports in Google Sheets with comparisons, filters and every row (Productivity).
+- [Tovak](https://launchfree.io/listings/tovak.html): Find a nearby tow truck or roadside provider and call directly (Travel).
 - [ToolBuddy](https://launchfree.io/listings/toolbuddy.html): 120+ browser tools for PDF, image, video, audio and game-dev files (Productivity).
 - [Toolaxy](https://launchfree.io/listings/toolaxy.html): Free online tools and calculators, no sign-up, no downloads (Productivity).
 - [Tool Picker](https://launchfree.io/listings/tool-picker.html): Free weekly newsletter: three AI tools compared for one everyday job, one winner (AI / ML).
@@ -92,6 +96,9 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [The Good Tracker](https://launchfree.io/listings/the-good-tracker.html): Voice-first symptom, food and medicine tracker (Health).
 - [Texwell for Google Docs](https://launchfree.io/listings/texwell-for-google-docs.html): Type or paste LaTeX in Google Docs and keep every equation editable (Productivity).
 - [TextVerge](https://launchfree.io/listings/textverge.html): AI text detector demo and writing guides that flag stock phrasing (AI / ML).
+- [TextHuman](https://launchfree.io/listings/texthuman.html): Free AI to human text converter with tone presets (AI / ML).
+- [Textcuts](https://launchfree.io/listings/textcuts.html): Quick replies in your keyboard, fill in the name, send (Productivity).
+- [Teleprompter: Read to Camera](https://launchfree.io/listings/teleprompter-read-to-camera.html): Read a script near the lens while recording video on your iPhone (Creator Tools).
 - [Tavella Move-Year Tax Organizer](https://launchfree.io/listings/tavella-move-year-tax-organizer.html): Build a tax records checklist for a move from New York or New Jersey to Florida (Fintech).
 - [TallySprint](https://launchfree.io/listings/tallysprint.html): A free daily math crossword - fill the number grid so every equation is true (Education).
 - [TabPad - Planner & Team Workspace](https://launchfree.io/listings/tabpad-planner-and-team-workspace.html): Plan your day and fit in the work your team sends you (Productivity).
@@ -113,31 +120,24 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Stepkiln for Framer](https://launchfree.io/listings/stepkiln-for-framer.html): Multi-step forms for Framer with conditional logic and live price totals (Productivity).
 - [Stage Plot Maker](https://launchfree.io/listings/stage-plot-maker.html): Create a stage plot and input list to share before the show (Creator Tools).
 - [Spyke AI](https://launchfree.io/listings/spyke-ai.html): Keep business calls moving while teams are on the job (AI / ML).
-- [SpinningWheel.app](https://launchfree.io/listings/spinningwheel-app.html): Free custom wheel: paste a list, spin, remove winners (SaaS).
-- [SourcingHQ](https://launchfree.io/listings/sourcinghq.html): AI sourcing assistant: send RFQs, compare quotes (SaaS).
-- [Sourceferry for Framer](https://launchfree.io/listings/sourceferry-for-framer.html): Turn Framer pages into a static site or a Next.js project, from the canvas (Productivity).
-- [SOPLO](https://launchfree.io/listings/soplo.html): Real-time road alerts from drivers. Free, no ads (Travel).
-- [SonicBend](https://launchfree.io/listings/sonicbend.html): Change a song's pitch in the browser, free, with no upload (Entertainment).
-- [Solve My Cube](https://launchfree.io/listings/solve-my-cube.html): Online Cube Solver - Free 3D Step-by-Step Solution (Entertainment).
-- [SoloStack](https://launchfree.io/listings/solostack.html): Practical AI workflow guides and templates for freelancers (Productivity).
 
 ## Categories
-- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1328 free AI / ML launches.
-- [Productivity](https://launchfree.io/categories/productivity.html): 1324 free Productivity launches.
-- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 772 free Creator Tools launches.
-- [SaaS](https://launchfree.io/categories/saas.html): 663 free SaaS launches.
+- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1333 free AI / ML launches.
+- [Productivity](https://launchfree.io/categories/productivity.html): 1331 free Productivity launches.
+- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 776 free Creator Tools launches.
+- [SaaS](https://launchfree.io/categories/saas.html): 668 free SaaS launches.
 - [Developer Tools](https://launchfree.io/categories/developer-tools.html): 593 free Developer Tools launches.
-- [Entertainment](https://launchfree.io/categories/entertainment.html): 568 free Entertainment launches.
-- [Education](https://launchfree.io/categories/education.html): 514 free Education launches.
-- [Marketing](https://launchfree.io/categories/marketing.html): 444 free Marketing launches.
-- [Lifestyle](https://launchfree.io/categories/lifestyle.html): 404 free Lifestyle launches.
-- [Fintech](https://launchfree.io/categories/fintech.html): 386 free Fintech launches.
-- [E-commerce](https://launchfree.io/categories/e-commerce.html): 251 free E-commerce launches.
+- [Entertainment](https://launchfree.io/categories/entertainment.html): 573 free Entertainment launches.
+- [Education](https://launchfree.io/categories/education.html): 519 free Education launches.
+- [Marketing](https://launchfree.io/categories/marketing.html): 446 free Marketing launches.
+- [Lifestyle](https://launchfree.io/categories/lifestyle.html): 407 free Lifestyle launches.
+- [Fintech](https://launchfree.io/categories/fintech.html): 388 free Fintech launches.
+- [E-commerce](https://launchfree.io/categories/e-commerce.html): 253 free E-commerce launches.
 - [Other](https://launchfree.io/categories/other.html): 243 free Other launches.
-- [Health](https://launchfree.io/categories/health.html): 214 free Health launches.
-- [Service](https://launchfree.io/categories/service.html): 170 free Service launches.
-- [Travel](https://launchfree.io/categories/travel.html): 141 free Travel launches.
-- [Community](https://launchfree.io/categories/community.html): 85 free Community launches.
+- [Health](https://launchfree.io/categories/health.html): 215 free Health launches.
+- [Service](https://launchfree.io/categories/service.html): 172 free Service launches.
+- [Travel](https://launchfree.io/categories/travel.html): 143 free Travel launches.
+- [Community](https://launchfree.io/categories/community.html): 86 free Community launches.
 - [Affiliate](https://launchfree.io/categories/affiliate.html): 13 free Affiliate launches.
 
 ## Runway Radar (guides)
