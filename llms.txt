@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8477 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8480 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -127,7 +127,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Creator Tools](https://launchfree.io/categories/creator-tools.html): 801 free Creator Tools launches.
 - [SaaS](https://launchfree.io/categories/saas.html): 690 free SaaS launches.
 - [Developer Tools](https://launchfree.io/categories/developer-tools.html): 620 free Developer Tools launches.
-- [Entertainment](https://launchfree.io/categories/entertainment.html): 600 free Entertainment launches.
+- [Entertainment](https://launchfree.io/categories/entertainment.html): 601 free Entertainment launches.
 - [Education](https://launchfree.io/categories/education.html): 536 free Education launches.
 - [Marketing](https://launchfree.io/categories/marketing.html): 468 free Marketing launches.
 - [Lifestyle](https://launchfree.io/categories/lifestyle.html): 420 free Lifestyle launches.
@@ -136,7 +136,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Other](https://launchfree.io/categories/other.html): 249 free Other launches.
 - [Health](https://launchfree.io/categories/health.html): 229 free Health launches.
 - [Service](https://launchfree.io/categories/service.html): 176 free Service launches.
-- [Travel](https://launchfree.io/categories/travel.html): 150 free Travel launches.
+- [Travel](https://launchfree.io/categories/travel.html): 152 free Travel launches.
 - [Community](https://launchfree.io/categories/community.html): 89 free Community launches.
 - [Affiliate](https://launchfree.io/categories/affiliate.html): 13 free Affiliate launches.
 
