@@ -134997,7 +134997,7 @@
   "tagline": "Free online tests for your mic, webcam, keyboard and more",
   "desc": "DeviceTry is a set of free hardware tests that run in your browser. You can check your microphone, webcam, speakers, keyboard, mouse, gamepad, screen…",
   "emoji": "D",
-  "logo": "",
+  "logo": "https://devicetry.com/icon.png",
   "cat": "Other",
   "url": "https://devicetry.com",
   "stage": "Live",
