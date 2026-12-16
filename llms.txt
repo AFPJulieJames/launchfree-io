@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8820 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8822 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -94,6 +94,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [SizeMarker](https://launchfree.io/listings/sizemarker.html): Product spec sheets from real photos, with exact dimensions (Productivity).
 - [Silt](https://launchfree.io/listings/silt.html): Design on your live React app (Developer Tools).
 - [Side Hustle Tax Prep Kit](https://launchfree.io/listings/side-hustle-tax-prep-kit.html): Printable year-end tax organizer for freelancers, gig workers and side hustlers (Fintech).
+- [Shuffle](https://launchfree.io/listings/shuffle.html): Create, schedule and automatically publish social posts (Marketing).
 - [ShouldI](https://launchfree.io/listings/shouldi.html): A free yes-or-no oracle for reflection and curiosity (Lifestyle).
 - [Shipfolio.ai](https://launchfree.io/listings/shipfolio-ai.html): Portfolio analytics via MCP for indie makers (SaaS).
 - [Shahplay](https://launchfree.io/listings/shahplay.html): shach, chess, shah, online,game (Entertainment).
@@ -119,7 +120,6 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [reAPI](https://launchfree.io/listings/reapi.html): One API for top AI image, video, chat, music, and code models (AI / ML).
 - [ReadyCV](https://launchfree.io/listings/readycv.html): Free AI CV builder with ATS-friendly PDF downloads and no watermark (AI / ML).
 - [RB Trading Pro Journal](https://launchfree.io/listings/rb-trading-pro-journal.html): Trading journal with live prop drawdown tracking (Fintech).
-- [Random Animal Tool](https://launchfree.io/listings/random-animal-tool.html): Free random animal generator with pictures and facts (Education).
 
 ## Categories
 - [Productivity](https://launchfree.io/categories/productivity.html): 1461 free Productivity launches.
@@ -129,10 +129,10 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Developer Tools](https://launchfree.io/categories/developer-tools.html): 648 free Developer Tools launches.
 - [Entertainment](https://launchfree.io/categories/entertainment.html): 641 free Entertainment launches.
 - [Education](https://launchfree.io/categories/education.html): 559 free Education launches.
-- [Marketing](https://launchfree.io/categories/marketing.html): 483 free Marketing launches.
+- [Marketing](https://launchfree.io/categories/marketing.html): 484 free Marketing launches.
 - [Lifestyle](https://launchfree.io/categories/lifestyle.html): 434 free Lifestyle launches.
 - [Fintech](https://launchfree.io/categories/fintech.html): 417 free Fintech launches.
-- [E-commerce](https://launchfree.io/categories/e-commerce.html): 264 free E-commerce launches.
+- [E-commerce](https://launchfree.io/categories/e-commerce.html): 265 free E-commerce launches.
 - [Other](https://launchfree.io/categories/other.html): 260 free Other launches.
 - [Health](https://launchfree.io/categories/health.html): 235 free Health launches.
 - [Service](https://launchfree.io/categories/service.html): 176 free Service launches.
