@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8481 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8484 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -20,6 +20,9 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Disclaimer](https://launchfree.io/disclaimer.html): Site disclaimer for LaunchFree.io.
 
 ## Recent launches
+- [Ironhaus](https://launchfree.io/listings/ironhaus.html): Log every set. Beat your last and best (Health).
+- [Imagey](https://launchfree.io/listings/imagey.html): Online image tools for everyday editing (Creator Tools).
+- [All About Confucius & Analects](https://launchfree.io/listings/all-about-confucius-analects.html): A teacher for the AI age, the Analects for a new era (Education).
 - [ZuvoSign](https://launchfree.io/listings/zuvosign.html): Free e-signatures with proof anyone can check (Productivity).
 - [Zizta](https://launchfree.io/listings/zizta.html): All-in-one AI SEO toolkit for content and rankings (Marketing).
 - [Zip Opener: Password Protected](https://launchfree.io/listings/zip-opener-password-protected.html): Open password-protected archives on your iPhone (Productivity).
@@ -117,24 +120,21 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [RefereeAhead](https://launchfree.io/listings/refereeahead.html): AI pre-submission peer review for life-science manuscripts (AI / ML).
 - [Redirect Sniffer](https://launchfree.io/listings/redirect-sniffer.html): Free online URL redirect checker. Trace any link through its full redirect chain (Developer Tools).
 - [ReconcileDiff](https://launchfree.io/listings/reconcilediff.html): Compare two CSV or Excel files on a key column and list every row that differs (Fintech).
-- [Rebulut](https://launchfree.io/listings/rebulut.html): Turkish dental practice software for appointments and treatment plans (Health).
-- [ReadyHaul](https://launchfree.io/listings/readyhaul.html): Houston dirt and ready-mix hauling jobs board (SaaS).
-- [RadicStep](https://launchfree.io/listings/radicstep.html): Simplify radicals with step-by-step math (Education).
 
 ## Categories
 - [Productivity](https://launchfree.io/categories/productivity.html): 1395 free Productivity launches.
 - [AI / ML](https://launchfree.io/categories/ai-ml.html): 1377 free AI / ML launches.
-- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 801 free Creator Tools launches.
+- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 802 free Creator Tools launches.
 - [SaaS](https://launchfree.io/categories/saas.html): 690 free SaaS launches.
 - [Developer Tools](https://launchfree.io/categories/developer-tools.html): 620 free Developer Tools launches.
 - [Entertainment](https://launchfree.io/categories/entertainment.html): 601 free Entertainment launches.
-- [Education](https://launchfree.io/categories/education.html): 536 free Education launches.
+- [Education](https://launchfree.io/categories/education.html): 537 free Education launches.
 - [Marketing](https://launchfree.io/categories/marketing.html): 468 free Marketing launches.
 - [Lifestyle](https://launchfree.io/categories/lifestyle.html): 421 free Lifestyle launches.
 - [Fintech](https://launchfree.io/categories/fintech.html): 405 free Fintech launches.
 - [E-commerce](https://launchfree.io/categories/e-commerce.html): 259 free E-commerce launches.
 - [Other](https://launchfree.io/categories/other.html): 249 free Other launches.
-- [Health](https://launchfree.io/categories/health.html): 229 free Health launches.
+- [Health](https://launchfree.io/categories/health.html): 230 free Health launches.
 - [Service](https://launchfree.io/categories/service.html): 176 free Service launches.
 - [Travel](https://launchfree.io/categories/travel.html): 152 free Travel launches.
 - [Community](https://launchfree.io/categories/community.html): 89 free Community launches.
