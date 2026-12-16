@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8484 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 8536 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -20,9 +20,61 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Disclaimer](https://launchfree.io/disclaimer.html): Site disclaimer for LaunchFree.io.
 
 ## Recent launches
+- [Zentor](https://launchfree.io/listings/zentor.html): The AI assistant for a team of one (Productivity).
+- [Yambo](https://launchfree.io/listings/yambo.html): A seek and find game where your person is the one hiding (Entertainment).
+- [Volt Ghost](https://launchfree.io/listings/volt-ghost.html): Free disposable email with name-based addresses, 24-hour inboxes and no sign-up (SaaS).
+- [vids2text.com](https://launchfree.io/listings/vids2text-com.html): Convert local video and audio into editable transcripts in your browser (Creator Tools).
+- [UnscramblePlus](https://launchfree.io/listings/unscrambleplus.html): Free word unscrambler, jumble solver and scramble maker (Education).
+- [TripGems](https://launchfree.io/listings/tripgems.html): Your best trip photos, picked for you and made into an album (Travel).
+- [TOBIDASE AR Quote Comparison Calculator](https://launchfree.io/listings/tobidase-ar-quote-comparison-calculator.html): Compare two AR event quotes in yen over three or six months (Productivity).
+- [Thunder VPN - Proxy Unlimited](https://launchfree.io/listings/thunder-vpn-proxy-unlimited.html): Browse with ease using Thunder VPN, a simple VPN proxy for iPhone (Other).
+- [ThreadSignal](https://launchfree.io/listings/threadsignal.html): Find people already asking for what you sell (Marketing).
+- [SVG2Any](https://launchfree.io/listings/svg2any.html): Free browser-local SVG conversion and vector tools (Developer Tools).
+- [SPXCommerce](https://launchfree.io/listings/spxcommerce.html): AI-powered enterprise eCommerce and marketplace platform (E-commerce).
+- [SEO GEO Ranked Tools](https://launchfree.io/listings/seo-geo-ranked-tools.html): Free SEO checks for website owners planning a redesign or comparing costs (Marketing).
+- [Save Sterling - Fuel Price Checker](https://launchfree.io/listings/save-sterling-fuel-price-checker.html): Find the cheapest petrol and diesel near you (Lifestyle).
+- [RocketScribe](https://launchfree.io/listings/rocketscribe.html): Turns audio and video recordings into searchable, editable transcripts (Productivity).
+- [ReelCue](https://launchfree.io/listings/reelcue.html): Score your video in the style of any reference track (Creator Tools).
+- [RecallBase](https://launchfree.io/listings/recallbase.html): Never lose an AI chat again (AI / ML).
+- [PocketArt by Keith](https://launchfree.io/listings/pocketart-by-keith.html): Private art inventory and PDF catalog for artists and collectors (Creator Tools).
+- [PNGMaker](https://launchfree.io/listings/pngmaker.html): Create transparent PNG images in your browser (Creator Tools).
+- [Pixel Grid Maker](https://launchfree.io/listings/pixel-grid-maker.html): Free browser pixel art maker with photo-to-pixel conversion and PNG/SVG export (Creator Tools).
+- [PinBreak](https://launchfree.io/listings/pinbreak.html): Check the certificate pins in older Android and iOS builds before renewal (Developer Tools).
+- [PhotoView](https://launchfree.io/listings/photoview.html): Publish finished photography on a site of your own (SaaS).
+- [Orzoni](https://launchfree.io/listings/orzoni.html): UI components and prompts for AI coding agents (Developer Tools).
+- [one-by.one](https://launchfree.io/listings/one-by-one.html): Plan with ChatGPT or Claude. See one task at a time on your iPhone (Productivity).
+- [OLM](https://launchfree.io/listings/olm.html): Free gym management software built for martial arts academies (Health).
+- [OfficeFreeTools](https://launchfree.io/listings/officefreetools.html): Free online tools for everyday office work (Productivity).
+- [MunaLuma](https://launchfree.io/listings/munaluma.html): Astrology guides and a chat for your birth chart questions (Lifestyle).
+- [Moaworks n8n Workflow Pack](https://launchfree.io/listings/moaworks-n8n-workflow-pack.html): 3 import-ready n8n workflows: order alerts, invoice AI, support triage (Productivity).
+- [Middle Word](https://launchfree.io/listings/middle-word.html): Find the secret word between two others in the dictionary (Entertainment).
+- [MeshCrate](https://launchfree.io/listings/meshcrate.html): A private browser viewer for GLB, STL and OBJ files (Creator Tools).
+- [Kitloom](https://launchfree.io/listings/kitloom.html): One idea in, a complete content kit out (AI / ML).
+- [K-Shelf](https://launchfree.io/listings/k-shelf.html): 1-second Olive Young & pharmacy price, ingredient and tax-refund check. Free (Travel).
+- [Join My Train](https://launchfree.io/listings/join-my-train.html): Little questions. Closer friendships. Free games and a train full of memories (Entertainment).
+- [JeitoBR](https://launchfree.io/listings/jeitobr.html): 60+ free online tools for Brazil, no sign-up (Productivity).
 - [Ironhaus](https://launchfree.io/listings/ironhaus.html): Log every set. Beat your last and best (Health).
 - [Imagey](https://launchfree.io/listings/imagey.html): Online image tools for everyday editing (Creator Tools).
+- [Hello Mailroom](https://launchfree.io/listings/hello-mailroom.html): Open MSG, EML, winmail.dat and PST email files in your browser, never uploaded (Productivity).
+- [GTO Fisher](https://launchfree.io/listings/gto-fisher.html): Solver-Powered AI Poker Agent (Education).
+- [GetScheduleMaker](https://launchfree.io/listings/getschedulemaker.html): Free online schedule maker for daily, weekly and monthly timetables (Productivity).
+- [Fresh Invites](https://launchfree.io/listings/fresh-invites.html): Free anonymous Muse invite pool, roll the dice, 12 languages (Community).
+- [FreeResumeBuilder.app](https://launchfree.io/listings/freeresumebuilder-app.html): Free ATS-friendly resume builder, PDF export, no watermark (Productivity).
+- [ForaTopo](https://launchfree.io/listings/foratopo.html): Mushroom fruiting forecast and 3D terrain scouting map for foragers (Lifestyle).
+- [Flowzoai](https://launchfree.io/listings/flowzoai.html): AI-Powered CRM to Automate Sales, Manage Leads & Accelerate Business Growth (SaaS).
+- [EverySymbol](https://launchfree.io/listings/everysymbol.html): Free symbols to copy and paste, plus cipher and Morse tools (Productivity).
+- [DMFast](https://launchfree.io/listings/dmfast.html): Auto-reply to Instagram comments and send your link by DM (Marketing).
+- [Cotton](https://launchfree.io/listings/cotton.html): An AI assistant that runs your weekly business admin in Chrome (Productivity).
+- [ClimbContent](https://launchfree.io/listings/climbcontent.html): See which businesses ChatGPT and Google recommend and what to write next (SaaS).
+- [ChoosingWheel](https://launchfree.io/listings/choosingwheel.html): Free random name picker wheel and party game generators (Productivity).
+- [cards by DIGITAL-RAILWAYS](https://launchfree.io/listings/cards-by-digital-railways.html): All-in-one link-in-bio & digital cards with custom domain support (Productivity).
+- [BuildCostPad](https://launchfree.io/listings/buildcostpad.html): Estimate home repairs and compare three roof bids on one printable sheet (Productivity).
+- [BugHex Booking Time Zone Tester](https://launchfree.io/listings/bughex-booking-time-zone-tester.html): Test one appointment across five cities and catch duplicate local times (Developer Tools).
+- [BrushPDF](https://launchfree.io/listings/brushpdf.html): Hide answers in exam PDFs with one click, 100% locally (Education).
+- [BrandPreflight](https://launchfree.io/listings/brandpreflight.html): Free Brand Compliance Checker, No Signup (Creator Tools).
 - [All About Confucius & Analects](https://launchfree.io/listings/all-about-confucius-analects.html): A teacher for the AI age, the Analects for a new era (Education).
+- [AI Teammate Starter Kit (Free Sample) by Elsa Labs](https://launchfree.io/listings/ai-teammate-starter-kit-free-sample-by-elsa-labs.html): Hand client admin to an AI assistant: free prompt sample for freelancers (AI / ML).
+- [1sec.tools](https://launchfree.io/listings/1sec-tools.html): Free browser tools: AI API cost calculator, WebP compressor, JSON, UTM links (Developer Tools).
 - [ZuvoSign](https://launchfree.io/listings/zuvosign.html): Free e-signatures with proof anyone can check (Productivity).
 - [Zizta](https://launchfree.io/listings/zizta.html): All-in-one AI SEO toolkit for content and rankings (Marketing).
 - [Zip Opener: Password Protected](https://launchfree.io/listings/zip-opener-password-protected.html): Open password-protected archives on your iPhone (Productivity).
@@ -68,76 +120,24 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Tengwar](https://launchfree.io/listings/tengwar.html): Learn Elvish, Klingon and Dothraki with short Duolingo-style lessons (Education).
 - [Template Lab](https://launchfree.io/listings/template-lab.html): Spreadsheet and document templates for freelancers and families (Productivity).
 - [TeaserKit](https://launchfree.io/listings/teaserkit.html): Launch videos with music cut to the beat (Developer Tools).
-- [TableSnap](https://launchfree.io/listings/tablesnap.html): Export any web table to CSV, Excel, TSV, Markdown or JSON (Productivity).
-- [Synctag](https://launchfree.io/listings/synctag.html): Summarize, draft and run workflows with AI (Productivity).
-- [SyncDev](https://launchfree.io/listings/syncdev.html): The working directory for AI models and MCP servers (Developer Tools).
-- [SupplyLedger](https://launchfree.io/listings/supplyledger.html): Check supplier invoices against purchase orders and receipts (Productivity).
-- [Sung with Love](https://launchfree.io/listings/sung-with-love.html): Turn a favorite memory into a personal song gift (Entertainment).
-- [Subwright](https://launchfree.io/listings/subwright.html): Offline transcription and subtitle studio for Mac and Windows (Creator Tools).
-- [SubtitlePop](https://launchfree.io/listings/subtitlepop.html): Auto subtitle generator with free AI subtitles (AI / ML).
-- [Stsx](https://launchfree.io/listings/stsx.html): Global trade export-import data platform: search customs data in plain language (SaaS).
-- [Store Switch: Any Store Go](https://launchfree.io/listings/store-switch-any-store-go.html): Browse 175 App Store regions without changing your Apple Account (Productivity).
-- [Sticker Sonoro](https://launchfree.io/listings/sticker-sonoro.html): Make WhatsApp stickers with sound from a photo, GIF, or video (Creator Tools).
-- [StatikCMS](https://launchfree.io/listings/statikcms.html): Edit your AI-built website without editing code (Developer Tools).
-- [Startupcarriers](https://launchfree.io/listings/startupcarriers.html): New USDOT carriers the morning after they register, before they get authority (Productivity).
-- [SpanUI](https://launchfree.io/listings/spanui.html): 100+ components for React, Vue and HTML. No extra dependencies (Developer Tools).
-- [SoundMIDI](https://launchfree.io/listings/soundmidi.html): Browser-local audio to MIDI converter (AI / ML).
-- [SOS Mind](https://launchfree.io/listings/sos-mind.html): A practical approach to focus and calm (Health).
-- [Sokko](https://launchfree.io/listings/sokko.html): AI agents that are part of your company that keep working after you log off (Productivity).
-- [Snowflake Makers](https://launchfree.io/listings/snowflake-makers.html): Cut virtual paper snowflakes and print your own folding templates (Creator Tools).
-- [Snipmemo](https://launchfree.io/listings/snipmemo.html): Turn public TikTok videos into text and subtitles (Creator Tools).
-- [Smakplan](https://launchfree.io/listings/smakplan.html): Plan meals for the week and see the grocery estimate change with each swap (Lifestyle).
-- [SloMo](https://launchfree.io/listings/slomo.html): Screen time control app for iPhone and Android with focus planning (Productivity).
-- [SlideFromPDF](https://launchfree.io/listings/slidefrompdf.html): Convert PDF to editable PowerPoint (Productivity).
-- [Sleepzly](https://launchfree.io/listings/sleepzly.html): Sleepzly: a personalized sleep app with Worlds, mixer, stories, and AI coaching (Health).
-- [Skinwell AI: Skincare Scanner](https://launchfree.io/listings/skinwell-ai-skincare-scanner.html): Scan skincare labels and see if they suit your skin (Health).
-- [Skalix.ai](https://launchfree.io/listings/skalix-ai.html): AI voice and chat agents for sales, lead qualification and customer support (AI / ML).
-- [Sitemotion](https://launchfree.io/listings/sitemotion.html): Turn your website into a motion video (Marketing).
-- [SiteBaton](https://launchfree.io/listings/sitebaton.html): German fieldbook for rail, construction and home projects (Productivity).
-- [SI Link](https://launchfree.io/listings/si-link.html): One VPN for your phone and laptop, with a 72-hour free trial (Service).
-- [Shotonia AI](https://launchfree.io/listings/shotonia-ai.html): Turn one photo into a trending AI video template (AI / ML).
-- [ShortsMonkey](https://launchfree.io/listings/shortsmonkey.html): Find YouTube videos that outperform their channel size (Creator Tools).
-- [ShortDramaNav](https://launchfree.io/listings/shortdramanav.html): Cross-platform vertical short drama finder, free-episode tracker, and Coin vs. VIP cost calculator (Entertainment).
-- [ShopSavvy Data API](https://launchfree.io/listings/shopsavvy-data-api.html): Product details, current prices and price history over one REST API (Developer Tools).
-- [ShopSavvy](https://launchfree.io/listings/shopsavvy.html): Free price comparison app: every store's price, sorted lowest first (Productivity).
-- [SharkPoint](https://launchfree.io/listings/sharkpoint.html): Dive logbook with every dive on your own 3D globe (Travel).
-- [SerpUp](https://launchfree.io/listings/serpup.html): The agentic handler for your Search Console (AI / ML).
-- [SEO APPI](https://launchfree.io/listings/seo-appi.html): Compare ChatGPT citations with Google rankings (Marketing).
-- [SendNow](https://launchfree.io/listings/sendnow.html): Put NDA gates and watermarks on shared documents (SaaS).
-- [SecretPicker](https://launchfree.io/listings/secretpicker.html): Organize a Secret Santa draw with private reveal links and no sign-up (Lifestyle).
-- [SearchScope](https://launchfree.io/listings/searchscope.html): Inspect technical SEO and rendered-page signals in Chrome (Developer Tools).
-- [Scrim](https://launchfree.io/listings/scrim.html): Hide anything on your screen. Instantly (Productivity).
-- [SayToki](https://launchfree.io/listings/saytoki.html): Free voice recorder with private AI transcription (AI / ML).
-- [SalesEQ](https://launchfree.io/listings/saleseq.html): Record sales calls without a bot and search every conversation (SaaS).
-- [Rootless Farm](https://launchfree.io/listings/rootless-farm.html): Hydroponics field manual: plant targets, free calculators, AI diagnosis (Lifestyle).
-- [Roast This Web](https://launchfree.io/listings/roast-this-web.html): Independent conversion audits for ecommerce and websites (Marketing).
-- [Rizr](https://launchfree.io/listings/rizr.html): AI rizz & dating reply assistant for Tinder, Hinge and Bumble chats (AI / ML).
-- [Resumes ATS: Free Resume Text Checker](https://launchfree.io/listings/resumes-ats-free-resume-text-checker.html): Review your résumé text and formatting before you apply (Productivity).
-- [Repstub for HighLevel](https://launchfree.io/listings/repstub-for-highlevel.html): Won deals and payments in, approved rep statements out (Productivity).
-- [Reportly](https://launchfree.io/listings/reportly.html): One-page branded SEO reports from a Search Console CSV (SaaS).
-- [Rentsera](https://launchfree.io/listings/rentsera.html): Property management software for Canadian landlords (SaaS).
-- [RemoveAny](https://launchfree.io/listings/removeany.html): Brush unwanted objects, people, text, and marks out of photos online (AI / ML).
-- [RefereeAhead](https://launchfree.io/listings/refereeahead.html): AI pre-submission peer review for life-science manuscripts (AI / ML).
-- [Redirect Sniffer](https://launchfree.io/listings/redirect-sniffer.html): Free online URL redirect checker. Trace any link through its full redirect chain (Developer Tools).
-- [ReconcileDiff](https://launchfree.io/listings/reconcilediff.html): Compare two CSV or Excel files on a key column and list every row that differs (Fintech).
 
 ## Categories
-- [Productivity](https://launchfree.io/categories/productivity.html): 1395 free Productivity launches.
-- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1377 free AI / ML launches.
-- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 802 free Creator Tools launches.
-- [SaaS](https://launchfree.io/categories/saas.html): 690 free SaaS launches.
-- [Developer Tools](https://launchfree.io/categories/developer-tools.html): 620 free Developer Tools launches.
-- [Entertainment](https://launchfree.io/categories/entertainment.html): 601 free Entertainment launches.
-- [Education](https://launchfree.io/categories/education.html): 537 free Education launches.
-- [Marketing](https://launchfree.io/categories/marketing.html): 468 free Marketing launches.
-- [Lifestyle](https://launchfree.io/categories/lifestyle.html): 421 free Lifestyle launches.
+- [Productivity](https://launchfree.io/categories/productivity.html): 1410 free Productivity launches.
+- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1380 free AI / ML launches.
+- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 809 free Creator Tools launches.
+- [SaaS](https://launchfree.io/categories/saas.html): 694 free SaaS launches.
+- [Developer Tools](https://launchfree.io/categories/developer-tools.html): 625 free Developer Tools launches.
+- [Entertainment](https://launchfree.io/categories/entertainment.html): 604 free Entertainment launches.
+- [Education](https://launchfree.io/categories/education.html): 540 free Education launches.
+- [Marketing](https://launchfree.io/categories/marketing.html): 471 free Marketing launches.
+- [Lifestyle](https://launchfree.io/categories/lifestyle.html): 424 free Lifestyle launches.
 - [Fintech](https://launchfree.io/categories/fintech.html): 405 free Fintech launches.
-- [E-commerce](https://launchfree.io/categories/e-commerce.html): 259 free E-commerce launches.
-- [Other](https://launchfree.io/categories/other.html): 249 free Other launches.
-- [Health](https://launchfree.io/categories/health.html): 230 free Health launches.
+- [E-commerce](https://launchfree.io/categories/e-commerce.html): 260 free E-commerce launches.
+- [Other](https://launchfree.io/categories/other.html): 250 free Other launches.
+- [Health](https://launchfree.io/categories/health.html): 231 free Health launches.
 - [Service](https://launchfree.io/categories/service.html): 176 free Service launches.
-- [Travel](https://launchfree.io/categories/travel.html): 152 free Travel launches.
-- [Community](https://launchfree.io/categories/community.html): 89 free Community launches.
+- [Travel](https://launchfree.io/categories/travel.html): 154 free Travel launches.
+- [Community](https://launchfree.io/categories/community.html): 90 free Community launches.
 - [Affiliate](https://launchfree.io/categories/affiliate.html): 13 free Affiliate launches.
 
 ## Runway Radar (guides)
