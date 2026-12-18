@@ -143790,5 +143790,21 @@
   "slug": "seatem",
   "date": "2026-12-17",
   "mrr": ""
+ },
+ {
+  "id": "sostenible-ai",
+  "name": "sostenible.ai",
+  "tagline": "Sustainability reporting software for small and medium-sized businesses",
+  "desc": "sostenible.ai helps small and medium-sized businesses organise the sustainability data they already have, such as energy and water consumption, team…",
+  "emoji": "S",
+  "logo": "",
+  "cat": "SaaS",
+  "url": "https://sostenible.ai",
+  "stage": "Live",
+  "votes": 0,
+  "featured": false,
+  "slug": "sostenible-ai",
+  "date": "2026-12-18",
+  "mrr": ""
  }
 ]
