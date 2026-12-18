@@ -143806,5 +143806,21 @@
   "slug": "sostenible-ai",
   "date": "2026-12-18",
   "mrr": ""
+ },
+ {
+  "id": "placeme",
+  "name": "PlaceMe",
+  "tagline": "Turn existing product photos into fresh catalog and lifestyle shots",
+  "desc": "PlaceMe is a virtual photography studio for Shopify clothing, fragrance and jewelry brands. It places your existing product photos into consistent…",
+  "emoji": "P",
+  "logo": "",
+  "cat": "E-commerce",
+  "url": "https://tryplaceme.app",
+  "stage": "Live",
+  "votes": 0,
+  "featured": false,
+  "slug": "placeme",
+  "date": "2026-12-18",
+  "mrr": ""
  }
 ]
