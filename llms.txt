@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 9578 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 9584 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -30,6 +30,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [x2x Lite Manufacturing](https://launchfree.io/listings/x2x-lite-manufacturing.html): Track material use and batch costs in QuickBooks Online (SaaS).
 - [World Clock - Time Zones & Day/Night Map](https://launchfree.io/listings/world-clock-time-zones-and-day-night-map.html): World clock with time zones and a live day and night map (Productivity).
 - [Workforme.ie](https://launchfree.io/listings/workforme-ie.html): Jobs across all 32 counties (Service).
+- [WIC Reset Pro](https://launchfree.io/listings/wic-reset-pro.html): Read Epson and Canon waste ink counters for free. Full resets need a paid key (Productivity).
 - [WhatsMyIP.now](https://launchfree.io/listings/whatsmyip-now.html): Privacy tools and IP information for everyone. IP geolocation is approximate (Developer Tools).
 - [WhatsBazi](https://launchfree.io/listings/whatsbazi.html): Free BaZi chart calculator, Four Pillars, in 6 languages (Other).
 - [Welcome to New Year](https://launchfree.io/listings/welcome-to-new-year.html): Send a New Year photo card that opens at midnight (Lifestyle).
@@ -119,19 +120,18 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [rotfl.si](https://launchfree.io/listings/rotfl-si.html): History and art quizzes: spot what really happened and what was made up (Education).
 - [Roamovie](https://launchfree.io/listings/roamovie.html): Pick travel photos, clips and a length. Roamovie picks scenes and edits a film (Travel).
 - [Rizza AI](https://launchfree.io/listings/rizza-ai.html): Snapchat-style 18+ AI companion web app with 50 realistic AI characters (Entertainment).
-- [Rig](https://launchfree.io/listings/rig.html): One desktop app that starts, watches and fixes your whole dev setup (Developer Tools).
 
 ## Categories
-- [Productivity](https://launchfree.io/categories/productivity.html): 1608 free Productivity launches.
-- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1505 free AI / ML launches.
-- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 898 free Creator Tools launches.
+- [Productivity](https://launchfree.io/categories/productivity.html): 1609 free Productivity launches.
+- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1506 free AI / ML launches.
+- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 900 free Creator Tools launches.
 - [SaaS](https://launchfree.io/categories/saas.html): 774 free SaaS launches.
 - [Entertainment](https://launchfree.io/categories/entertainment.html): 717 free Entertainment launches.
 - [Developer Tools](https://launchfree.io/categories/developer-tools.html): 699 free Developer Tools launches.
 - [Education](https://launchfree.io/categories/education.html): 611 free Education launches.
-- [Marketing](https://launchfree.io/categories/marketing.html): 508 free Marketing launches.
+- [Marketing](https://launchfree.io/categories/marketing.html): 509 free Marketing launches.
 - [Lifestyle](https://launchfree.io/categories/lifestyle.html): 487 free Lifestyle launches.
-- [Fintech](https://launchfree.io/categories/fintech.html): 458 free Fintech launches.
+- [Fintech](https://launchfree.io/categories/fintech.html): 459 free Fintech launches.
 - [E-commerce](https://launchfree.io/categories/e-commerce.html): 297 free E-commerce launches.
 - [Other](https://launchfree.io/categories/other.html): 282 free Other launches.
 - [Health](https://launchfree.io/categories/health.html): 256 free Health launches.
