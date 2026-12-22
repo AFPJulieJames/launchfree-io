@@ -153342,5 +153342,21 @@
   "slug": "filltally",
   "date": "2026-12-20",
   "mrr": ""
+ },
+ {
+  "id": "open-hardware-daily",
+  "name": "Open Hardware Daily",
+  "tagline": "A daily directory and newsletter of open-source hardware projects",
+  "desc": "Open Hardware Daily is a daily directory and newsletter of open-source hardware. It covers design tools, dev boards, firmware, machines, test gear…",
+  "emoji": "O",
+  "logo": "",
+  "cat": "Other",
+  "url": "https://muse.ai/s/open-hardware-daily-xaxc6xrxjmzxsi2xs/mnMR09gXrQHyU3PIfPo6ymfGTnyt7gNWnMLcbkXW5VA",
+  "stage": "Live",
+  "votes": 0,
+  "featured": false,
+  "slug": "open-hardware-daily",
+  "date": "2026-12-18",
+  "mrr": ""
  }
 ]
