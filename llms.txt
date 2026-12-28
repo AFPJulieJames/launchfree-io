@@ -2,7 +2,7 @@
 
 > LaunchFree.io (brand name: The Runway) is a free, human-reviewed launch directory for founders, indie makers, and side hustlers. Anyone can submit a product, service, business, or idea and receive a permanent listing page with a free dofollow backlink, a "Listed on The Runway" badge, and a feature in the weekly "Runway Radar" newsletter. Listing is free forever. No fees, no approval fee, no paywall. Every submission is reviewed by a real person within about 24 hours.
 
-Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 11285 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
+Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@launchfree.io. There are currently 11338 live launches spanning categories including AI / ML, Developer Tools, SaaS, Creator Tools, Productivity, Fintech, Education, Other, Health, Service, Marketing, Travel, Community, E-commerce, Affiliate, Entertainment, Lifestyle.
 
 ## Key pages
 - [Home](https://launchfree.io/): What The Runway is and why it exists: a free, human-reviewed launch directory. Every launch needs a runway; yours is free.
@@ -21,6 +21,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 
 ## Recent launches
 - [ZKPro 量化智库](https://launchfree.io/listings/zkpro.html): Check crypto backtests after fees, trade by trade | 逐笔看加密策略扣费后收益 (Fintech).
+- [Zerøbyte Business](https://launchfree.io/listings/zer-byte-business.html): Sales, stock, customers and expenses for Nigerian sellers, in naira (E-commerce).
 - [xRace](https://launchfree.io/listings/xrace.html): Race friends and score tandem drifts in a 3D city in your browser (Entertainment).
 - [xdeCocoon](https://launchfree.io/listings/xdecocoon.html): Explore X Articles by topic and see what readers bookmarked this week (Productivity).
 - [WriteOffKit](https://launchfree.io/listings/writeoffkit.html): Turn bank statement PDFs into Schedule C tax deductions, no bank login needed (SaaS).
@@ -37,6 +38,7 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Vokeni](https://launchfree.io/listings/vokeni.html): Online audio studio for stem splitting, audio-to-MIDI & BPM/key tools (Creator Tools).
 - [Voice Teleprompter for Video](https://launchfree.io/listings/voice-teleprompter-for-video.html): Look at the camera and just talk: the text follows your voice (Creator Tools).
 - [VersionBridge](https://launchfree.io/listings/versionbridge.html): Find and fix breaking changes in custom Odoo modules (Developer Tools).
+- [VerifiedWidget](https://launchfree.io/listings/verifiedwidget.html): Show your real Google reviews on any website, updated automatically (Marketing).
 - [Vera by Business Intelligence DNA](https://launchfree.io/listings/vera-by-business-intelligence-dna.html): AI receptionist and sales rep that answers the calls you miss (AI / ML).
 - [VenueChart](https://launchfree.io/listings/venuechart.html): Plan wedding seating and draw event floor plans to scale (Productivity).
 - [Velvet Onion](https://launchfree.io/listings/velvet-onion.html): Your private browser, on your server (Developer Tools).
@@ -51,6 +53,8 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [Try Grok Imagine](https://launchfree.io/listings/try-grok-imagine.html): Create AI images and videos with Grok Imagine (AI / ML).
 - [TrustOriginality.ai](https://launchfree.io/listings/trustoriginality-ai.html): Check before you share. Show that you checked (AI / ML).
 - [TrendTemplate AI Dance Video Generator](https://launchfree.io/listings/trendtemplate-ai-dance-video-generator.html): Make yourself dance to viral TikTok choreography from 1 photo in 720p (Creator Tools).
+- [Image Translator](https://launchfree.io/listings/translateimages.html): Translate image text across 132 languages while keeping the original design (AI / ML).
+- [Traitling](https://launchfree.io/listings/traitling.html): Free 12-question dere type test with no sign-up (Entertainment).
 - [Tockstead](https://launchfree.io/listings/tockstead.html): Free online metronome, instrument tuner & click-track maker (Entertainment).
 - [Tina C. Audiobooks](https://launchfree.io/listings/tina-c-audiobooks.html): Independent audiobooks and everyday learning resources (Entertainment).
 - [Timer on Screen](https://launchfree.io/listings/timer-on-screen.html): A free full-screen countdown timer for classrooms, meetings and focused work (Education).
@@ -61,8 +65,11 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [The Jobs API](https://launchfree.io/listings/the-jobs-api.html): Build a job board with postings straight from employer career sites (Developer Tools).
 - [The Free Proxy List](https://launchfree.io/listings/the-free-proxy-list.html): Free proxy list, checked around the clock, keyless API (Developer Tools).
 - [The Five Buck Shop: Free 2026 Schedule C Tax Tools](https://launchfree.io/listings/the-five-buck-shop-free-2026-schedule-c-tax-tools.html): Free no-signup 2026 Schedule C tax calculators & bank CSV categorizer (Fintech).
+- [The 24 Seven](https://launchfree.io/listings/the-24-seven.html): Free calculators, guides and short games for everyday math (Education).
 - [Tempmailkey](https://launchfree.io/listings/tempmailkey.html): Free temporary email you can get back with your inbox key (Developer Tools).
+- [Temblit](https://launchfree.io/listings/temblit.html): One sentence about your business becomes a complete website you can edit (SaaS).
 - [TeloVale Migration Acceptance](https://launchfree.io/listings/telovale-migration-acceptance.html): Offline checks for whether Shopify review migrations actually survived (E-commerce).
+- [TCF Trainer](https://launchfree.io/listings/tcf-trainer.html): Practise TCF Canada listening and reading with answer explanations (Education).
 - [TaskTracker](https://launchfree.io/listings/tasktracker.html): Recurring task accountability for remote and multi-location teams (Productivity).
 - [tapntool Topsoil Calculator](https://launchfree.io/listings/tapntool-topsoil-calculator.html): Free topsoil calculator: yards, bags and cost (Productivity).
 - [tapntool Mulch Calculator](https://launchfree.io/listings/tapntool-mulch-calculator.html): Free mulch calculator: yards, bags and cost (Productivity).
@@ -71,7 +78,9 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [TapeCount](https://launchfree.io/listings/tapecount.html): Free UK DIY and building material calculators (Lifestyle).
 - [Tap Tempo](https://launchfree.io/listings/tap-tempo.html): Free tap tempo and BPM counter (Creator Tools).
 - [Talk](https://launchfree.io/listings/talk.html): An AI agent that answers your customers on WhatsApp, by your rules (AI / ML).
+- [Swayclip](https://launchfree.io/listings/swayclip.html): Create images and direct short AI videos (AI / ML).
 - [SurgePV](https://launchfree.io/listings/surgepv.html): Solar design and proposal software for installers and EPCs (SaaS).
+- [Super Resolution](https://launchfree.io/listings/super-resolution.html): Upscale images up to 10× with Real-ESRGAN (AI / ML).
 - [Subscription Split Calculator](https://launchfree.io/listings/subscription-split-calculator.html): Split a shared family plan and see what each person owes (Productivity).
 - [Stuckwell](https://launchfree.io/listings/stuckwell.html): Free printable label maker that lines up inside the die-cuts (Productivity).
 - [Stubquill](https://launchfree.io/listings/stubquill.html): Free online invoice, quote & estimate PDF generator (Fintech).
@@ -107,37 +116,28 @@ Operated by Automated Income Tools LLC. Founder: Julie James. Contact: hello@lau
 - [SEOKING](https://launchfree.io/listings/seoking.html): 36 free SEO tools with clear reports, no sign up (Marketing).
 - [SEO4Personal](https://launchfree.io/listings/seo4personal.html): Pay-as-you-go Google rank and AI citation tracking, launching soon (Marketing).
 - [Sellfetti](https://launchfree.io/listings/sellfetti.html): Prepare marketplace listings faster with Sellfetti (E-commerce).
+- [Seeto](https://launchfree.io/listings/seeto.html): Competitive intelligence for SaaS teams. Know what competitors ship and charge (SaaS).
 - [SEC Filings & Financial Facts MCP](https://launchfree.io/listings/sec-filings-and-financial-facts-mcp.html): Query live SEC EDGAR filings & XBRL financial facts via REST or MCP (AI / ML).
 - [Seabird](https://launchfree.io/listings/seabird.html): Website analytics that shows which posts and searches bring paying customers (SaaS).
 - [Scrolling Text](https://launchfree.io/listings/scrolling-text.html): Freemium scrolling text generator: export GIF, WebM or embed (Creator Tools).
-- [SCORMVault.com](https://launchfree.io/listings/scormvault-com.html): Self-serve SCORM hosting and dispatch software for courses on any LMS (Education).
-- [Saypane](https://launchfree.io/listings/saypane.html): Offline dictation and transcription for Windows (Productivity).
-- [Sanctions & Company ID MCP](https://launchfree.io/listings/sanctions-and-company-id-mcp.html): Screen OFAC, UN & UK sanctions lists and verify LEIs via REST or MCP (AI / ML).
-- [Saga Watchlist](https://launchfree.io/listings/saga-watchlist.html): Star Wars timeline order, plus the fastest route for the time you have (Entertainment).
-- [RupeeCompass](https://launchfree.io/listings/rupeecompass.html): Android family finance with SMS-based expense tracking (Fintech).
-- [RunningSolo](https://launchfree.io/listings/runningsolo.html): Free one person business toolkit: 11 zero-login tools (Productivity).
-- [RukoCheck India](https://launchfree.io/listings/rukocheck-india.html): India's free scam checker in Hindi, check before you pay (Fintech).
-- [Rowfold Order Check](https://launchfree.io/listings/rowfold-order-check.html): Match orders to payments and flag discrepancies offline (E-commerce).
-- [Rowfold Batch Studio](https://launchfree.io/listings/rowfold-batch-studio.html): Resize, rename and convert product photos offline (Creator Tools).
-- [Rosterdraw](https://launchfree.io/listings/rosterdraw.html): Free classroom & party randomizers that remember your lists (Education).
 
 ## Categories
-- [Productivity](https://launchfree.io/categories/productivity.html): 1894 free Productivity launches.
-- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1675 free AI / ML launches.
-- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 1065 free Creator Tools launches.
-- [SaaS](https://launchfree.io/categories/saas.html): 919 free SaaS launches.
-- [Entertainment](https://launchfree.io/categories/entertainment.html): 864 free Entertainment launches.
-- [Developer Tools](https://launchfree.io/categories/developer-tools.html): 794 free Developer Tools launches.
-- [Education](https://launchfree.io/categories/education.html): 756 free Education launches.
-- [Lifestyle](https://launchfree.io/categories/lifestyle.html): 602 free Lifestyle launches.
-- [Marketing](https://launchfree.io/categories/marketing.html): 585 free Marketing launches.
-- [Fintech](https://launchfree.io/categories/fintech.html): 577 free Fintech launches.
-- [E-commerce](https://launchfree.io/categories/e-commerce.html): 358 free E-commerce launches.
+- [Productivity](https://launchfree.io/categories/productivity.html): 1902 free Productivity launches.
+- [AI / ML](https://launchfree.io/categories/ai-ml.html): 1683 free AI / ML launches.
+- [Creator Tools](https://launchfree.io/categories/creator-tools.html): 1070 free Creator Tools launches.
+- [SaaS](https://launchfree.io/categories/saas.html): 924 free SaaS launches.
+- [Entertainment](https://launchfree.io/categories/entertainment.html): 867 free Entertainment launches.
+- [Developer Tools](https://launchfree.io/categories/developer-tools.html): 799 free Developer Tools launches.
+- [Education](https://launchfree.io/categories/education.html): 761 free Education launches.
+- [Lifestyle](https://launchfree.io/categories/lifestyle.html): 605 free Lifestyle launches.
+- [Marketing](https://launchfree.io/categories/marketing.html): 591 free Marketing launches.
+- [Fintech](https://launchfree.io/categories/fintech.html): 578 free Fintech launches.
+- [E-commerce](https://launchfree.io/categories/e-commerce.html): 359 free E-commerce launches.
 - [Other](https://launchfree.io/categories/other.html): 328 free Other launches.
 - [Health](https://launchfree.io/categories/health.html): 304 free Health launches.
-- [Travel](https://launchfree.io/categories/travel.html): 210 free Travel launches.
-- [Service](https://launchfree.io/categories/service.html): 207 free Service launches.
-- [Community](https://launchfree.io/categories/community.html): 129 free Community launches.
+- [Travel](https://launchfree.io/categories/travel.html): 211 free Travel launches.
+- [Service](https://launchfree.io/categories/service.html): 208 free Service launches.
+- [Community](https://launchfree.io/categories/community.html): 130 free Community launches.
 - [Affiliate](https://launchfree.io/categories/affiliate.html): 18 free Affiliate launches.
 
 ## Runway Radar (guides)
