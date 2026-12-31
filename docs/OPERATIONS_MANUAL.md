@@ -16,8 +16,8 @@ House style: no em dashes in body copy, anywhere, ever.
 
 **LaunchFree.io**, brand name **The Runway**, is a free product launch directory. Founders, indie
 builders and side hustlers submit a product and get a permanent listing page, a free dofollow
-backlink, a "Listed on The Runway" badge, and a spot in the weekly newsletter. Every submission is
-reviewed by a person, usually within about 24 hours.
+backlink, a "Listed on The Runway" badge, and eligibility to be featured in the weekly newsletter. Every submission is
+reviewed by a person before publication. Review times vary based on submission volume.
 
 **The promise, which is the entire brand: free to list, forever.** No listing fee, no approval fee,
 no paywall, no skip-the-queue upsell. The idea came from hitting paywalls on TAAFT, Futurepedia,
@@ -33,7 +33,7 @@ Tagline: "Every launch needs a runway. Yours is free."
 | Owner | Julie James |
 | Legal entity | Automated Income Tools LLC |
 | X handle | @JulieBuilds |
-| Newsletter | The Runway Radar, weekly on Fridays, on Beehiiv |
+| Newsletter | The Runway Radar, weekly on Tuesdays, on Beehiiv |
 | Scale as of 2026-08-16 | 235 live launches across 17 categories |
 
 **Money.** The core directory is free and stays free. Revenue is meant to come from sponsored
@@ -177,8 +177,8 @@ If intake ever needs to point somewhere else, it is one constant, `WEBHOOK_URL`,
 script block in `submit.html`. The way to test any change is the same: submit through the live form
 and confirm the record appears in Airtable and the email arrives.
 
-Builders are told to expect a decision in about 24 hours. That promise is on the form and in
-`llms.txt`, so it is a real commitment.
+Builders are told every submission is reviewed before publication and that review times vary based on
+submission volume. No fixed turnaround is promised on the form, the site or in `llms.txt`.
 
 ### Step 2: review
 
@@ -220,9 +220,9 @@ kindly. Review emails say exactly what is needed to move forward, usually a live
 
 ## 7. Newsletter: The Runway Radar
 
-Weekly, on Fridays, sent from Beehiiv. The signup form is embedded on the homepage.
+Weekly, on Tuesdays, sent from Beehiiv. The signup form is embedded on the homepage.
 
-Content shape: the week's new launches, plus the top voted launch of the week.
+Content shape: the week's new launches, plus the top voted launch of the week, which is considered for the featured spot. Not every approved launch is guaranteed a feature.
 
 **Pick the weekly winner from the Supabase `launch_votes` table**, filtered to launches approved
 that week and sorted by votes. Never from `listings.json`, where every value is 0.
@@ -348,7 +348,7 @@ access to first. Everything else follows from it.
 
 **Weekly**
 
-- Send The Runway Radar on Friday, top launch picked from the Supabase vote counts
+- Send The Runway Radar on Tuesday, top launch picked from the Supabase vote counts
 - Skim Search Console for coverage errors and new indexing
 
 **Monthly**
