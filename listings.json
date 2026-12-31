@@ -185406,5 +185406,37 @@
  "slug": "ai-search-geo-readiness-checker",
  "date": "2026-12-30",
  "mrr": ""
+},
+{
+ "id": "percentdelta-percent-change-calculator",
+ "name": "PercentDelta - Percent Change Calculator",
+ "tagline": "Free percent change calculators with step-by-step working",
+ "desc": "Free percent change calculator with step-by-step working. Find percentage increase or decrease between two numbers instantly, with formula, examples…",
+ "emoji": "P",
+ "logo": "",
+ "cat": "Education",
+ "url": "https://www.percentchangecalculator.org/",
+ "stage": "Live",
+ "votes": 0,
+ "featured": false,
+ "slug": "percentdelta-percent-change-calculator",
+ "date": "2026-12-30",
+ "mrr": ""
+},
+{
+ "id": "bugsnaps",
+ "name": "BugSnaps",
+ "tagline": "Website security assessments and free phishing link checks",
+ "desc": "BugSnaps helps website owners identify security issues and decide which fixes to prioritize. MyPentest assesses websites and explains the findings…",
+ "emoji": "B",
+ "logo": "",
+ "cat": "SaaS",
+ "url": "https://bugsnaps.in",
+ "stage": "Live",
+ "votes": 0,
+ "featured": false,
+ "slug": "bugsnaps",
+ "date": "2026-12-30",
+ "mrr": ""
 }
 ]
