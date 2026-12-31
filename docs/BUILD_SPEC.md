@@ -223,6 +223,12 @@ things are two separate listings, not duplicates).
 
 ---
 
+### Submission limit (added 2026-12-30)
+
+Each builder may submit up to 3 products in any rolling 7-day period, counted by
+builder email. Make blocks extras at the form. Submissions received before the
+limit went live are not affected.
+
 ## 6. Copy rules
 
 - **No em dashes in body copy.** Not in the description, the story, the bio, or the tagline. Rewrite
